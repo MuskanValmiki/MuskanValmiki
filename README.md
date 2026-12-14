@@ -77,6 +77,11 @@
       </a>
       <br>ReactJs
     </td>
+    <td>
+      <a>
+        <img src="https://github.com/MuskanValmiki/MuskanValmiki/blob/main/Java%20Logo%20with%20Steaming%20Cup%20Icon.png" width="80"/>
+      </a>
+    </td>
   </tr>
 </table>
 <br>
