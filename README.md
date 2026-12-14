@@ -14,7 +14,7 @@
 ✔ Callme: ***Muskan Valmiki*** or ***TeamWorker*** 😊 <br>
 ✔ 🔭 I’m currently working With NatWest Group <br>
 ✔ 🌱 I’m currently learning **everything 🤣**<br>
-✔ 👨‍💻 All of my projects are available at [https://github.com/MuskanValmiki/MuskanValmiki](https://github.com/MuskanValmiki/MuskanValmiki)<br>
+✔ 👨‍💻 All of my projects are available at [https://github.com/MuskanValmiki/](https://github.com/MuskanValmiki/)<br>
 ✔ 📫 How to reach me **muskan20@navgurukul.org**<br>
 ✔ Ask from me anything you want, If I am alive I will answer within seconds 😉<br>
 ✔ Fun fact : *I Always try to learn something new and then sleep till it store in the brain* 😎<br><br><br><br>
@@ -22,11 +22,7 @@
 <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
 <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px">&nbsp;Things I Know ....<br>
 
-<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
-
-
-<img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px">&nbsp;***Things I Know ....***
-> <i>Tools, languages, and other things that I like to work with.</i>
+<i>Tools, languages, and other things that I like to work with.</i>
 <br>
 <table>
   <tr>
@@ -88,6 +84,7 @@
 <br>
 <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
 <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
+
 <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px">&nbsp;Let's Connect ....
 <p align="center">
      <a href="https://www.linkedin.com/in/muskan-valmikee-0ba3a3213/"><img src="https://img.icons8.com/bubbles/50/000000/linkedin.png" width="60px" alt="LinkedIn"/></a>
